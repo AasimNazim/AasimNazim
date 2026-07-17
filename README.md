@@ -5,9 +5,7 @@ Software Engineering Student | AI & Software Development Enthusiast
 
 ## About Me
 
-- 🎓 BS Software Engineering Student
-- 💻 Interested in Software Engineering, AI, and Cybersecurity
-- 🚀 Building practical solutions using modern technologies
+I am a Software Engineering student currently building expertise in application development, data science pipelines, and project architectures. My background combines technical engineering foundations with leadership and instructional experience, allowing me to approach software development with a clear understanding of both low-level logic and high-level product design.
 
 ## Tech Stack
 
