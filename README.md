@@ -1,1 +1,37 @@
-About MeI am a Software Engineering student currently building expertise in application development, data science pipelines, and project architectures. My background combines technical engineering foundations with leadership and instructional experience, allowing me to approach software development with a clear understanding of both low-level logic and high-level product design.Currently Learning: Advanced mobile application layouts, state management, and predictive data modeling.Core Focus: Structural system design, requirement specification mapping, and clean data preprocessing.Technical SkillsProgramming Languages: Python, Dart, C#, C++, SQLFrameworks & Libraries: Flutter, Streamlit, Pandas, NumPyDatabases & Tools: MySQL, Git, GitHub, Cisco Packet Tracer  Methodologies: Software Requirement Specifications (SRS), Data Flow Diagrams (DFD), Scrum Task ManagementFeatured ProjectsInteractive Sentiment Analysis Dashboard: A Python and Streamlit application utilizing natural language processing (NLP) to process text file reviews and output structural data visualizations.Household Power Consumption Analytics: A data science pipeline executing feature engineering and trend analysis on large-scale energy consumption datasets.University Networking Architecture: A complete network architecture design configured via Cisco Packet Tracer to ensure secure and optimized routing.
+
+# Hi, I'm Aasim Nazim 👋
+
+Software Engineering Student | AI & Software Development Enthusiast
+
+## About Me
+
+- 🎓 BS Software Engineering Student
+- 💻 Interested in Software Engineering, AI, and Cybersecurity
+- 🚀 Building practical solutions using modern technologies
+
+## Tech Stack
+
+Languages:
+Python | C | Dart | C++ | JavaScript
+
+Frontend:
+Flutter | HTML | CSS
+
+AI/Data:
+Machine Learning | NLP | Data Pipeline
+
+Tools:
+GitHub | Figma | Jira | Tableau | MS Acess | MS Excel | Cisco Packet Tracer
+
+## Featured Projects
+
+SmartScan Billing App
+Fake Job Detection System
+Hotel Sentiment Analysis
+Mini LMS
+
+## Connect With Me
+
+LinkedIn:
+Portfolio:
+Email:
